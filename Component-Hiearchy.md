@@ -24,7 +24,7 @@
 ## My Music
 * Collections of Songs Container + Collection of Song
 
-##Play-song-bar
+## Play-song-bar
 *PlaylistContainer + NowPlaying
 
 
