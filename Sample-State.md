@@ -3,26 +3,29 @@
 Outline of Saundrafy
 ``` javascript
 
-  {
+{
   entities: {
     users: {
       1: {
         id: 1,
         username: 'kevin',
         img_url: "random_url",
-        playlist: [12,3,5,67,8]
+        playlist: [12,3,5,67,8],
+        friends: [2,3]
         },
       2: {
         id: 2 ,
         username: "chris",
         img_url: "derpderp_url",
-        playlist: [1,23,4,5]
+        playlist: [1,23,4,5],
+        friends: [1,3]
       },
       3: {
         id: 3,
         username "sunny",
         img_url: "afljriogjajaieurl",
-        playlist: [1,3,4,5,6]
+        playlist: [1,3,4,5,6],
+        friends: [1,2]
       }
     },
 
@@ -127,12 +130,23 @@ Outline of Saundrafy
       }
     }
     
+    
+    
   },
   
   sessions {
     id: 1
     username: "kevin",
     liked_songs: [1,2,3,5]
-  }
+  },
 
+  ui: {
+    loading{
+      [true, false]
+    },
+    errors: {
+      login: ["Incorrect username/password combo"]
+    }
+  }
+}
 ```
