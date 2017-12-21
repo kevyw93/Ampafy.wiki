@@ -2,6 +2,7 @@
 
 Outline of Saundrafy
 ``` javascript
+
   {
   entities: {
     users: {
@@ -126,8 +127,6 @@ Outline of Saundrafy
       }
     }
     
-    
-    
   },
   
   sessions {
@@ -135,4 +134,5 @@ Outline of Saundrafy
     username: "kevin",
     liked_songs: [1,2,3,5]
   }
+
 ```
