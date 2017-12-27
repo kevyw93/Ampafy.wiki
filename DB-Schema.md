@@ -1,4 +1,4 @@
-# Schema
+# DB Schema
 ## Users
 | Col Name      | Data Type     | Constraints|
 | ------------- |:-------------:| ----------:|
