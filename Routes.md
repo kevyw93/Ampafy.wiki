@@ -23,6 +23,9 @@
 *   ## songs
      GET api/album/album_id - get album
 
+ *  ## search
+     create controller with index action to match params
+
 *   ## playlists
      GET api/playlist/playlist_id - get playlist by id
      POST api/users/user_id/playlists- post a playlist to a user
