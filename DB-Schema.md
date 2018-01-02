@@ -15,7 +15,7 @@
 | id            | int           | not null, primary key|
 | title         | str           | not null   |
 | user_id       | int           | not null|
-### Will have an array of song_ids through has_many associations 
+| song_ids      |               | 
 ### Will belongs_to a user
 
 ## Songs
@@ -26,7 +26,8 @@
 | author        | str           | not null   |
 | playlist_id   | int           | not null   |
 | album_id      | int           | not_null   |
-### Will belongs_to playlist and album association
+### Will be retrieved through join tables
+### Will belong to an album
 
 ### Albums
 | Col Name      | Data Type     | Constraints|
