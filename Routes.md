@@ -24,7 +24,6 @@
      GET api/album/album_id - get album
 
 *   ## playlists
-     GET api/playlist/user_id- get all user playlist
      GET api/playlist/playlist_id - get playlist by id  
      POST api/users/user_id/playlists- post a playlist to a user
      PATCH api/users/user_id/playlist/playlist_id - update chosen playlist of current user
